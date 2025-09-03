@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h2>ID Card Generator</h2>
+
+<form id="idForm">
+  Name:<br />
+  <input type="text" id="name" required><br /><br />
+
+  Father's Name:<br />
+  <input type="text" id="fatherName" required><br /><br />
+
+  Roll Number:<br />
+  <input type="text" id="rollNumber" required><br /><br />
+
+  Gender:<br />
+  <select id="gender" required>
+    <option value="" disabled selected>Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select><br /><br />
+
+  Course:<br />
+  <select id="course" required>
+    <option value="" disabled selected>Select Course</option>
+    <option>Web & App Development</option>
+    <option>AI</option>
+    <option>Graphic Design</option>
+    <option>Cybersecurity</option>
+  </select><br /><br />
+
+  <button type="submit">Generate ID Card</button>
+</form>
+
+<hr>
+
+<div id="idCard" style="display:none;">
+  <h3>Student ID Card</h3>
+  <p><b>Name:</b> <span id="cardName"></span> </p>
+
+  <p><b>Father's Name:</b> <span id="cardFatherName"></span></p>
+
+  <p><b>Roll Number:</b> <span id="cardRollNumber"></span></p>
+
+  <p><b>Gender:</b> <span id="cardGender"></span></p>
+  
+  <p><b>Course:</b> <span id="cardCourse"></span></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
